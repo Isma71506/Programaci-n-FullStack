@@ -21,7 +21,7 @@ Editor de código: Visual Studio Code
 
 Instalación y ejecución local
 
-1. Clonar el repositorio con git clone https://github.com/Isma71506/Scaligam-Proyecto-Egreso-ISBO-S.I.G.S.M
+1. Clonar el repositorio con git clone https://github.com/Isma71506/Programaci-n-FullStack
 
 2. Abrir la carpeta del proyecto en Visual Studio Code
 
