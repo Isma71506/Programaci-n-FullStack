@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Scaligam-Proyecto-Egreso-ISBO-S.I.G.S.M EjemploCommit
+=======
+# Scaligam-Proyecto-Egreso-ISBO-S.I.G.S.M
+>>>>>>> 85d9991 (feat: se agregó la última versión del código al repositorio)
 
 Proyecto Egreso BT Tecnologías de la Información 2026 — I.S.B.O.
 
@@ -21,7 +25,11 @@ Editor de código: Visual Studio Code
 
 Instalación y ejecución local
 
+<<<<<<< HEAD
 1. Clonar el repositorio con git clone https://github.com/Isma71506/Programaci-n-FullStack
+=======
+1. Clonar el repositorio con git clone https://github.com/Isma71506/Scaligam-Proyecto-Egreso-ISBO-S.I.G.S.M
+>>>>>>> 85d9991 (feat: se agregó la última versión del código al repositorio)
 
 2. Abrir la carpeta del proyecto en Visual Studio Code
 

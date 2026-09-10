@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categorías - Hospital de Clínicas</title>
+  <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/css/documentacion.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+      <nav class="col-12 col-md-3 col-lg-2 sidebar">
+        <img src="../assets/img/logo-hospital.svg" alt="Logo Hospital de Clínicas" class="logo-sidebar">
+        <p class="nombre-sistema">SIGSM</p>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="panel-administracion.html">📄 Documentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="encuestas.html">📊 Encuestas</a></li>
+          <li class="nav-item"><a class="nav-link active" href="categorias.html">⚙️ Categorías</a></li>
+        </ul>
+        <div class="nav-divider"></div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="../../../Servicios Comúnes/Autenticación/page/login.html">↩️
+              Cerrar sesión</a></li>
+        </ul>
+      </nav>
+      <main class="col-12 col-md-9 col-lg-10 contenido-principal">
+        <div class="encabezado-pagina">
+          <h1>Gestión de categorías</h1><a href="#formCategoria" class="btn btn-principal">+ Nueva categoría</a>
+        </div>
+        <div class="card-panel mb-4">
+          <div class="table-responsive">
+            <table class="table table-panel">
+              <thead>
+                <tr>
+                  <th>Categoría</th>
+                  <th>Documentos asociados</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Cardiología</td>
+                  <td>1</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Ginecología</td>
+                  <td>1</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Enfermería</td>
+                  <td>1</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Imagenología</td>
+                  <td>1</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Nefrología</td>
+                  <td>1</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card-panel" id="formCategoria">
+          <h2 class="h6 mb-3">Nueva categoría</h2>
+          <form action="#" method="get">
+            <div class="mb-3"><label for="nombreCategoria" class="form-label">Nombre</label><input class="form-control"
+                id="nombreCategoria" name="nombre" required maxlength="60"></div><button type="submit"
+              class="btn btn-principal">Guardar categoría</button>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>

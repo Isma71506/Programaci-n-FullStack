@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+<<<<<<< HEAD
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -235,3 +236,131 @@
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
+=======
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de administración - Documentación</title>
+  <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/css/documentacion.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+      <nav class="col-12 col-md-3 col-lg-2 sidebar">
+        <img src="../assets/img/logo-hospital.svg" alt="Logo Hospital de Clínicas" class="logo-sidebar">
+        <p class="nombre-sistema">SIGSM</p>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link active" href="panel-administracion.html">📄 Documentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="encuestas.html">📊 Encuestas</a></li>
+          <li class="nav-item"><a class="nav-link" href="categorias.html">⚙️ Categorías</a></li>
+        </ul>
+        <div class="nav-divider"></div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="../../../Servicios Comúnes/Autenticación/page/login.html">↩️
+              Cerrar sesión</a></li>
+        </ul>
+      </nav>
+
+      <main class="col-12 col-md-9 col-lg-10 contenido-principal">
+        <div class="encabezado-pagina">
+          <h1>Gestión de documentos</h1>
+        </div>
+
+        <div class="card-panel mb-4">
+          <h2 class="h6 mb-3">Documentos registrados</h2>
+          <div class="table-responsive">
+            <table class="table table-panel">
+              <thead>
+                <tr>
+                  <th>Título</th>
+                  <th>Categoría</th>
+                  <th>Tipo</th>
+                  <th>Fecha de creación</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Indicaciones para pacientes en tratamiento con anticoagulantes</td>
+                  <td>Cardiología</td>
+                  <td>Instructivo</td>
+                  <td>12/06/2026</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Preparación para estudios imagenológicos</td>
+                  <td>Imagenología</td>
+                  <td>Guía</td>
+                  <td>10/06/2026</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Pauta de cuidados para pacientes ostomizados</td>
+                  <td>Enfermería</td>
+                  <td>Protocolo</td>
+                  <td>05/06/2026</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Información para la interrupción voluntaria del embarazo</td>
+                  <td>Ginecología</td>
+                  <td>Información</td>
+                  <td>01/06/2026</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+                <tr>
+                  <td>Controles y recomendaciones para pacientes de nefrología</td>
+                  <td>Nefrología</td>
+                  <td>Recomendaciones</td>
+                  <td>28/05/2026</td>
+                  <td><button type="button" class="btn btn-sm btn-outline-secondary" disabled>Editar</button> <button
+                      type="button" class="btn btn-sm btn-outline-danger" disabled>Eliminar</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card-panel" id="formNuevoDocumento">
+          <h2 class="h6 mb-3">Cargar nuevo documento</h2>
+          <form action="#" method="get">
+            <div class="mb-3"><label for="tituloDoc" class="form-label">Título del documento</label><input type="text"
+                class="form-control" id="tituloDoc" name="titulo" required></div>
+            <div class="mb-3"><label for="categoriaDoc" class="form-label">Categoría</label><select class="form-select"
+                id="categoriaDoc" name="categoria" required>
+                <option value="" selected disabled>Seleccionar categoría</option>
+                <option>Ginecología</option>
+                <option>Cardiología</option>
+                <option>Enfermería</option>
+                <option>Imagenología</option>
+                <option>Nefrología</option>
+              </select></div>
+            <div class="mb-3"><label for="tipoDoc" class="form-label">Tipo de documento</label><select
+                class="form-select" id="tipoDoc" name="tipo" required>
+                <option value="" selected disabled>Seleccionar tipo</option>
+                <option>Guía</option>
+                <option>Instructivo</option>
+                <option>Protocolo</option>
+                <option>Información</option>
+                <option>Recomendaciones</option>
+                <option>Formulario</option>
+              </select></div>
+            <div class="mb-3"><label for="archivoDoc" class="form-label">Archivo (PDF)</label><input type="file"
+                class="form-control" id="archivoDoc" name="archivo" accept="application/pdf"></div>
+            <button type="submit" class="btn btn-principal">Guardar documento</button>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>
+>>>>>>> 85d9991 (feat: se agregó la última versión del código al repositorio)

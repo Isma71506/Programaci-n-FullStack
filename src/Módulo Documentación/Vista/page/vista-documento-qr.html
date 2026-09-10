@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+<<<<<<< HEAD
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -65,4 +66,80 @@
 
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
   </body>
+=======
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista documento QR - Hospital de Clínicas</title>
+  <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/css/documentacion.css" rel="stylesheet">
+  <style>
+    .qr-prueba { width: 220px; max-width: 100%; margin: auto; border: 8px solid #fff; box-shadow: 0 0 0 1px #d9d9d9; }
+    .qr-prueba svg { display: block; width: 100%; height: auto; }
+    .detalle-doc td:first-child { font-weight: 600; width: 38%; }
+  </style>
+</head>
+<body>
+  <div class="visor-documento">
+    <div class="encabezado-doc">
+      <img src="../assets/img/logo-hospital.svg" alt="Logo Hospital de Clínicas" class="logo-sidebar-doc">
+      <span class="categoria-doc">Cardiología</span>
+      <h1 class="h4">Indicaciones para pacientes en tratamiento con anticoagulantes</h1>
+      <p class="text-muted" style="font-size:.85rem">Documento de prueba - actualizado el 12/06/2026</p>
+    </div>
+
+    <div class="card-panel">
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+          <div class="qr-prueba" aria-label="Código QR de prueba no funcional">
+            <svg viewBox="0 0 210 210" role="img" aria-label="Código QR de prueba">
+              <rect width="210" height="210" fill="white"/>
+              <g fill="#111">
+                <rect x="10" y="10" width="60" height="60"/><rect x="20" y="20" width="40" height="40" fill="white"/><rect x="30" y="30" width="20" height="20"/>
+                <rect x="140" y="10" width="60" height="60"/><rect x="150" y="20" width="40" height="40" fill="white"/><rect x="160" y="30" width="20" height="20"/>
+                <rect x="10" y="140" width="60" height="60"/><rect x="20" y="150" width="40" height="40" fill="white"/><rect x="30" y="160" width="20" height="20"/>
+                <rect x="80" y="10" width="10" height="10"/><rect x="100" y="10" width="10" height="10"/><rect x="120" y="10" width="10" height="10"/>
+                <rect x="80" y="30" width="20" height="10"/><rect x="110" y="30" width="10" height="20"/><rect x="80" y="50" width="10" height="10"/><rect x="100" y="50" width="20" height="10"/>
+                <rect x="80" y="80" width="20" height="20"/><rect x="110" y="80" width="10" height="10"/><rect x="130" y="80" width="20" height="20"/><rect x="170" y="80" width="20" height="10"/>
+                <rect x="10" y="80" width="20" height="10"/><rect x="40" y="80" width="20" height="20"/><rect x="10" y="100" width="10" height="20"/><rect x="30" y="110" width="30" height="10"/>
+                <rect x="80" y="110" width="10" height="20"/><rect x="100" y="110" width="30" height="10"/><rect x="140" y="110" width="10" height="20"/><rect x="160" y="110" width="30" height="10"/>
+                <rect x="80" y="140" width="20" height="10"/><rect x="110" y="140" width="20" height="20"/><rect x="140" y="140" width="20" height="10"/><rect x="180" y="140" width="20" height="20"/>
+                <rect x="80" y="170" width="10" height="20"/><rect x="100" y="170" width="30" height="10"/><rect x="140" y="170" width="20" height="20"/><rect x="170" y="170" width="10" height="20"/><rect x="190" y="180" width="10" height="10"/>
+              </g>
+            </svg>
+          </div>
+          <small class="text-muted d-block mt-2">Código QR de prueba (no funcional)</small>
+        </div>
+
+        <div class="col-md-8">
+          <h2 class="h6">Datos del documento</h2>
+          <div class="table-responsive">
+            <table class="table table-sm detalle-doc">
+              <tbody>
+                <tr><td>Tipo de documento</td><td>Instructivo</td></tr>
+                <tr><td>Categoría</td><td>Cardiología</td></tr>
+                <tr><td>Archivo</td><td>indicaciones-anticoagulantes.pdf</td></tr>
+                <tr><td>Identificador</td><td>DOC-001</td></tr>
+                <tr><td>Estado</td><td>Disponible</td></tr>
+                <tr><td>Origen</td><td>Panel de administración</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <button type="button" class="btn btn-principal" disabled>Abrir PDF de prueba</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-panel mt-3">
+      <h2 class="h6">Contenido de referencia</h2>
+      <p class="mb-2" style="font-size:.92rem">Este es un documento de prueba para mostrar cómo se visualizaría la información asociada a un código QR.</p>
+      <p class="mb-0" style="font-size:.92rem">El contenido real, el archivo PDF y la generación del código QR se incorporarán posteriormente mediante el backend y la base de datos.</p>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="panel-administracion.html" class="btn btn-outline-secondary">Volver al panel de administración</a>
+    </div>
+  </div>
+</body>
+>>>>>>> 85d9991 (feat: se agregó la última versión del código al repositorio)
 </html>

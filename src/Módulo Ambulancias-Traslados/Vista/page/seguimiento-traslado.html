@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+<<<<<<< HEAD
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -131,3 +132,134 @@
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
+=======
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguimiento de traslado - Ambulancias</title>
+
+  <link href="../assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="../assets/css/ambulancias.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+      <!-- Sidebar -->
+      <nav class="col-12 col-md-3 col-lg-2 sidebar">
+        <img src="../assets/img/logo-hospital.svg" alt="Logo Hospital de Clínicas" class="logo-sidebar" />
+        <p class="nombre-sistema">SIGSM</p>
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a class="nav-link active" href="panel-traslados.html">🚑 Traslados</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="vehiculos.html">🚘 Vehículos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="personal.html">👥 Personal</a>
+          </li>
+        </ul>
+        <div class="nav-divider"></div>
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a class="nav-link" href="../../../Servicios Comúnes/Autenticación/page/login.html">↩️ Cerrar sesión</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Contenido principal -->
+      <main class="col-12 col-md-9 col-lg-10 contenido-principal">
+        <div class="encabezado-pagina">
+          <h1>Seguimiento del traslado <span id="idTraslado">#0124</span></h1>
+          <span id="estadoTraslado" class="badge badge-proceso fs-6">En proceso</span>
+        </div>
+
+        <div class="row">
+          <div class="col-12 col-lg-7 mb-3">
+            <div class="card-panel mb-3">
+              <h2 class="h6">Datos del traslado</h2>
+              <table class="table table-sm mb-0" style="font-size: 0.9rem">
+                <tr>
+                  <td class="text-muted">Paciente</td>
+                  <td id="datoElemento">Juan Pérez</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Origen</td>
+                  <td id="datoOrigen">Hospital de Clínicas</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Destino</td>
+                  <td id="datoDestino">Sanatorio Americano</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Conductor</td>
+                  <td id="datoConductor">Carlos Méndez</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Enfermero</td>
+                  <td id="datoEnfermero">Lucía Bentancur</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Vehículo</td>
+                  <td id="datoVehiculo">Ambulancia — Matrícula SAA 1234</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Hora de salida</td>
+                  <td id="datoSalida">09:15</td>
+                </tr>
+                <tr>
+                  <td class="text-muted">Hora estimada de llegada</td>
+                  <td id="datoLlegada">09:50</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="card-panel">
+              <h2 class="h6">Línea de tiempo</h2>
+              <ul class="list-unstyled" style="font-size: 0.9rem">
+                <li class="mb-3">
+                  <span class="badge badge-finalizado">✓</span>
+                  Solicitud registrada — 08:50
+                </li>
+                <li class="mb-3">
+                  <span class="badge badge-finalizado">✓</span>
+                  Salida del Hospital de Clínicas — 09:15
+                </li>
+                <li class="mb-3">
+                  <span class="badge badge-proceso">●</span>
+                  En tránsito hacia destino
+                </li>
+                <li class="mb-3 text-muted">
+                  <span class="badge bg-light text-dark border">○</span>
+                  Llegada a destino
+                </li>
+                <li class="text-muted">
+                  <span class="badge bg-light text-dark border">○</span>
+                  Retorno al hospital
+                </li>
+              </ul>
+
+              <form action="#" method="get">
+                <label for="nuevoEstado" class="form-label">Cambiar estado</label>
+                <select class="form-select mb-2" id="nuevoEstado" name="estado" required>
+                  <option>Pendiente</option>
+                  <option selected>En proceso</option>
+                  <option>Finalizado</option>
+                </select>
+                <button type="submit" class="btn btn-principal w-100 mt-2">Actualizar estado</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+</body>
+
+</html>
+>>>>>>> 85d9991 (feat: se agregó la última versión del código al repositorio)

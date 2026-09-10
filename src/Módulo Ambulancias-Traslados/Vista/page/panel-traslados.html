@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+<<<<<<< HEAD
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -132,3 +133,105 @@
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
+=======
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de gestión - Ambulancias</title>
+
+  <link href="../assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="../assets/css/ambulancias.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+      <!-- Sidebar -->
+      <nav class="col-12 col-md-3 col-lg-2 sidebar">
+        <img src="../assets/img/logo-hospital.svg" alt="Logo Hospital de Clínicas" class="logo-sidebar" />
+        <p class="nombre-sistema">SIGSM</p>
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a class="nav-link active" href="panel-traslados.html">🚑 Traslados</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="vehiculos.html">🚘 Vehículos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="personal.html">👥 Personal</a>
+          </li>
+        </ul>
+        <div class="nav-divider"></div>
+        <ul class="nav flex-column">
+          <li class="nav-item">
+            <a class="nav-link" href="../../../Servicios Comúnes/Autenticación/page/login.html">↩️ Cerrar sesión</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Contenido principal -->
+      <main class="col-12 col-md-9 col-lg-10 contenido-principal">
+        <div class="encabezado-pagina">
+          <h1>Gestión de traslados</h1>
+          <a href="alta-traslado.html" class="btn btn-principal">+ Nuevo traslado</a>
+        </div>
+
+        <div class="card-panel">
+          <div class="table-responsive">
+            <table class="table table-panel">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Paciente / elemento</th>
+                  <th>Origen</th>
+                  <th>Destino</th>
+                  <th>Conductor</th>
+                  <th>Hora salida</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#0124</td>
+                  <td>Juan Pérez</td>
+                  <td>Hospital de Clínicas</td>
+                  <td>Sanatorio Americano</td>
+                  <td>Carlos Méndez</td>
+                  <td>09:15</td>
+                  <td><span class="badge badge-proceso">En proceso</span></td>
+                  <td><a href="seguimiento-traslado.html" class="btn btn-sm btn-outline-secondary">Ver</a></td>
+                </tr>
+                <tr>
+                  <td>#0123</td>
+                  <td>María Rodríguez</td>
+                  <td>Hospital de Clínicas</td>
+                  <td>Hospital Maciel</td>
+                  <td>Diego Silva</td>
+                  <td>08:30</td>
+                  <td><span class="badge badge-finalizado">Finalizado</span></td>
+                  <td><a href="seguimiento-traslado.html" class="btn btn-sm btn-outline-secondary">Ver</a></td>
+                </tr>
+                <tr>
+                  <td>#0122</td>
+                  <td>Pedro González</td>
+                  <td>Hospital Pasteur</td>
+                  <td>Hospital de Clínicas</td>
+                  <td>Andrés López</td>
+                  <td>07:45</td>
+                  <td><span class="badge bg-light text-dark border">Pendiente</span></td>
+                  <td><a href="seguimiento-traslado.html" class="btn btn-sm btn-outline-secondary">Ver</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+</body>
+
+</html>
+>>>>>>> 85d9991 (feat: se agregó la última versión del código al repositorio)
